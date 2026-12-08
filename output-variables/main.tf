@@ -15,3 +15,4 @@ resource "aws_instance" "test" {
 output "Instance_public_IP" {
    value = aws_instance.test.public_ip
 }
+

@@ -17,11 +17,11 @@ resource "aws_instance" "test-instance"{
        tags          =   var.tag_name
 }
 
-# resource "aws_iam_user" "Creating_users" {
-#      count  = length(var.user_names)
-#      name   =  var.user_names[count.index]
+resource "aws_iam_user" "Creating_users" {
+     count  = length(var.user_names)
+     name   =  var.user_names[count.index]
   
-# }
+}
 
 
 
